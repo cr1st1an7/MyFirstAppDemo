@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309732396397",
+    "project_id": "my-first-app-cv",
+    "storage_bucket": "my-first-app-cv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309732396397:android:cc0be4755ad1399f889e64",
+        "android_client_info": {
+          "package_name": "com.cibertec.myfirstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCumavfHID1Ud7m33bH56Qmbmh8nrhrfrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

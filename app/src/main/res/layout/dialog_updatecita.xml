@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+
+    <!-- Fondo semitransparente -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@color/fondo"
+        android:alpha="0.5"
+        android:scaleType="centerCrop" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Actualizar Cita"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Campos solo lectura -->
+            <EditText
+                android:id="@+id/edt_medico_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Médico"
+                android:enabled="false"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/edt_especialidad_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Especialidad"
+                android:enabled="false"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Campos editables -->
+            <EditText
+                android:id="@+id/edt_fecha_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Fecha (dd/MM/yyyy)"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/edt_hora_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Hora (HH:mm)"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/edt_motivo_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Motivo"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/edt_observaciones_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Observaciones"
+                android:background="@drawable/edittext_rounded_border"
+                android:textColor="@color/white"
+                android:textColorHint="#B0BEC5"
+                android:padding="15dp"
+                android:gravity="top"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btn_guardar_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Actualizar"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:backgroundTint="#4095d6"
+                android:padding="18dp"
+                android:layout_marginBottom="10dp"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

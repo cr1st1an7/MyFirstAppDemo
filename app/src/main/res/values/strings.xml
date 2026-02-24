@@ -1,0 +1,26 @@
+<resources>
+    <!-- General -->
+    <string name="app_name">MediGO</string>
+
+    <!-- Login -->
+    <string name="login_inicie_sesion">Inicie Sesión</string>
+    <string name="login_desc_login">Ingrese para gestionar\n sus citas médicas en este hospital</string>
+    <string name="login_correo">Correo</string>
+    <string name="login_contrasena">Contraseña</string>
+    <string name="login_ingresar">Ingresar</string>
+    <string name="login_registrate">¿Aún no te has registrado?</string>
+    <string name="login_crea_cuenta">Crea una Cuenta</string>
+    <string name="login_recupera_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="login_recuperala">Recupérala aquí</string>
+
+    <!-- Registro -->
+    <string name="registro_crear_cuenta">Crear Cuenta</string>
+    <string name="registro_nombre">Nombre</string>
+    <string name="registro_apellidos">Apellidos</string>
+    <string name="registro_dni">DNI</string>
+    <string name="registro_edad">Edad</string>
+    <string name="registro_confirma_contrasena">Confirmar Contraseña</string>
+    <string name="registro_registrar">Registrar</string>
+    <string name="registro_tienes_cuenta">¿Ya tienes cuenta?</string>
+    <string name="registro_inicia_sesion">Inicia sesión</string>
+</resources>

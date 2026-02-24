@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+/local.properties
+
+# IDEA
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# OS
+.DS_Store
+
+# Build
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# 🔥 IMPORTANTE (esto faltaba)
+caches/
+build/

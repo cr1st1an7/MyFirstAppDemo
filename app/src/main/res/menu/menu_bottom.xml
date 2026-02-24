@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/itemHome"
+        android:icon="@drawable/ic_home"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/itemCitas"
+        android:icon="@drawable/ic_citas"
+        android:title="Citas" />
+
+    <item
+        android:id="@+id/itemPerfil"
+        android:icon="@drawable/ic_perfil"
+        android:title="Perfil" />
+</menu>
